@@ -1,0 +1,57 @@
+* {
+  margin : 0;
+  padding : 0;
+  box-sizing : 'border-box';
+  font-family: 'helvetica neue';
+}
+
+#root{
+  display: flex;
+  flex-wrap: wrap;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+body{
+
+  background-color: black;
+  color: white;
+}
+.div-1 {
+  display: flex;
+  flex-wrap: wrap;       /* Allows items to move to the next line */
+  overflow-y: auto;      /* Adds the vertical scroll bar when needed */
+  overflow-x: hidden;    /* Disables the horizontal scroll bar */
+  gap: 10px;             /* Optional: adds space between items */
+}
+
+
+.div-2{
+  /* display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center; */
+  color: rgb(255, 255, 255);
+  border:2px solid rgb(227, 206, 206);
+  margin: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: rgb(70, 70, 70);
+  text-align: center;
+  width: 200px;
+}
+
+.div-2 p{
+  margin: 12px;
+}
+.div-2 input{
+  font-weight: bold;
+}
+.div-2 img{
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 9px;
+  width: 140px;
+  height: 140px;
+}

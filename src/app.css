@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.outerDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    height: 250px;
+    width: 210px;
+    border-radius: 15px;
+}
+.maindiv{
+    display: flex;
+    flex-wrap: wrap ;
+
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+}
+.header button{
+    background-color: transparent;
+    font-size: .7em;
+    height: 20px;
+    width: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 3px;
+    border: 1.5px solid rgb(163,163,163);
+    color: rgb(88, 88, 88);
+}
+.header button p{
+    color: rgb(163, 163, 163);
+    font-weight: bold;
+}
+
+.header img{
+    border-radius: 50%;
+    height: 38px;
+    width: 38px;
+    border: 1.5px solid rgb(113, 111, 111);
+}
+.body{
+    margin-top: 10px;
+}
+
+.first{
+    padding : 5px;
+    color:black;
+    display: flex;
+    align-items: end;
+}
+
+.posting-date{
+    margin-left: 4px;
+    font-size: .7em;
+    color: rgb(197, 197, 197);
+}
+
+#role{
+    font-weight: bolder;
+    color: black;
+}
+
+.last{
+    display: flex;
+    padding: 2px;
+}
+.last span{
+    font-weight: bold;
+    font-size: small;
+    padding: 5px;
+    border-radius: 5px;
+    margin-right: 5px;
+    color: black;
+    background-color: rgb(210, 210, 210);
+}
+.footer{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid black;
+}
+.working{
+    color: black;
+}
+.working p{
+    color: rgb(163, 163, 163);
+    font-size: 13px;
+    font-weight: 300;
+}
+.footer button{
+    width: 80px;
+    height: 25px;
+    border-radius: 5px;
+    font-size: .7em;
+    background-color: black;
+    color: white;
+}
